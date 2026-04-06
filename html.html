@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студентам — РТУ МИРЭА</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background: #F0F4F9;
+            color: #1A2A3F;
+            line-height: 1.5;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0B1F33 0%, #0047AB 100%);
+            color: white;
+            width: 100%;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 24px;
+        }
+
+        .logo-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .logo-circle {
+            width: 56px;
+            height: 56px;
+            background: #FFFFFF;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            flex-shrink: 0;
+        }
+        
+        .logo-circle img {
+            width: 90%;
+            height: 90%;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .logo-text small {
+            font-size: 0.8rem;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .main-content {
+            width: 100%;
+            background: white;
+        }
+
+        .content-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 24px;
+            min-height: 60vh;
+        }
+
+        .content-inner h2 {
+            font-size: 1.5rem;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            color: #0B1F33;
+            border-left: 4px solid #00A3A3;
+            padding-left: 16px;
+        }
+
+        .content-inner h3 {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            color: #0047AB;
+        }
+
+        .content-inner p {
+            margin-bottom: 12px;
+            color: #2C3E4E;
+        }
+
+        .content-inner ul, .content-inner ol {
+            margin: 12px 0 20px 24px;
+        }
+
+        .content-inner li {
+            margin-bottom: 6px;
+        }
+
+        .content-inner a {
+            color: #00A3A3;
+            text-decoration: none;
+            border-bottom: 1px solid #B8D4E3;
+        }
+
+        .content-inner a:hover {
+            color: #0047AB;
+            border-bottom-color: #0047AB;
+        }
+
+        .content-inner table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+
+        .content-inner th, .content-inner td {
+            border: 1px solid #DCE5EC;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        .content-inner th {
+            background: #EFF3F8;
+            font-weight: 600;
+        }
+
+        .footer {
+            background: #0B1F33;
+            color: #B0C8E0;
+            width: 100%;
+            border-top: 1px solid #1E3A5F;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 24px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 700px) {
+            .header-inner, .content-inner, .footer-inner {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            .header h1 {
+                font-size: 1.4rem;
+            }
+            .logo-circle {
+                width: 44px;
+                height: 44px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-inner">
+            <div class="logo-row">
+                <div class="logo-circle">
+                    <img src="images/МИРЭА.svg.png" alt="Герб РТУ МИРЭА">
+                </div>
+                <div class="logo-text">РТУ МИРЭА <small>Студентам.</small></div>
+            </div>
+            <h1>Подключение лабораторного осцилографа к компьютеру </h1>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="content-inner">
+           
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">https://archive.org/details/peak-tech-p-1265</p>
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            Это драйвер как раз таки на осциллограф AKTAKOM лабораторный, он же настоящий тайландский PeakTech 1265, там же есть ПО с помощью которого открывается он на ПК
+        
+    </div>
+</div>
+
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/2.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            После перехода по ссылке скачиваем ISO файл и открываем его. Первое скачивает софт на осциллограф. Далее мы покажем как скачать USB драйвер.
+        </p>
+        
+    </div>
+</div>
+
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/3.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/4.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/5.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/6.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            Далее следуйте инструкции в скаченном ПДФ файле.
+        </p>
+        
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/7.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            После установки драйвера, вам необходимо подключить осциллограф через кабель USB A 2.0 - USB B.
+        </p>
+        
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/8.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            Затем заходите в папку, которую указывали при скачивании софта OSC software.
+        </p>
+        
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/9.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            Далее запускаем launcher.exe.
+        </p>
+        
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/10.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            В открытом окне необходимо нажать категорию Communications.
+        </p>
+        
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/11.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+        <img src="images/12.jpg" alt="Иллюстрация" style="max-width: 100%; height: auto; border-radius: 16px;">
+    </div>
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            Вуаля! Теперь вы можете переносить картины биений на экран компьютера
+        </p>
+        
+    </div>
+</div>
+<div style="background: #F8FAFE; border-radius: 24px; padding: 24px; margin-bottom: 30px; border: 1px solid #E3EAF2;">
+    <div style="text-align: left;">
+        <p style="color: #2C3E4E; font-size: 1rem; line-height: 1.5; margin-bottom: 12px;">
+            Мы надеемся, что данная инструкция поможет вам в выполнении Вашей работы. Желаем вам удачи в защите ваших лабораторных работ!
+        </p>
+        
+    </div>
+</div> 
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-inner">
+            РТУ МИРЭА • пр-т Вернадского, 78 • Выполнили суденты группы РКБО-01-25 ИРИ Соколов Н., Смирнов Д., Бахтяров Э.,Максим Р.
+        </div>
+    </div>
+
+</body>
+</html>
